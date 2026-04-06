@@ -80,6 +80,7 @@ def decrypt_try(ct, kbytes):
     except:
         return None
 
+# initial method
 if __name__ == "__main__":
     plaintext = b"Secret email!"
     # produce toy key
